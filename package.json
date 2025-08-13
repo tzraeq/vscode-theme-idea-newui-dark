@@ -1,7 +1,7 @@
 {
   "name": "idea-newui-dark",
   "displayName": "Intellij IDEA New UI Dark",
-  "description": "A VS Code theme inspired by IntelliJ IDEA New UI Dark, tuned for Java.",
+  "description": "A VS Code theme inspired by IntelliJ IDEA New UI Dark, mainly tuned for Java.",
   "repository": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark",
   "version": "0.8.0",
   "publisher": "tzraeq",
