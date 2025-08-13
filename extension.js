@@ -38,7 +38,7 @@ const intelliJConfigurationValues = {
 
 const CURRENT_VALUES = "Current Values";
 const INTELLIJ_VALUES = "IntelliJ Values";
-const DEFAULT_VALUES = "Default Values (Reset)";
+const DEFAULT_VALUES = "Default Values (Clear)";
 
 function showConfigurationHelper() {
 	const currentValues = {};
