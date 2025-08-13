@@ -1,10 +1,14 @@
 {
   "name": "idea-newui-dark",
-  "displayName": "Intellij IDEA New UI Dark",
+  "displayName": "JetBrains New UI Dark",
   "description": "A VS Code theme inspired by IntelliJ IDEA New UI Dark, mainly tuned for Java.",
   "keywords": [
 		"java",
 		"intellij",
+    "idea",
+    "jetbrains",
+    "newui",
+    "dark",
 		"darcula",
 		"semantic-highlighting"
 	],
@@ -45,8 +49,8 @@
     ]
   },
   "scripts": {
-    "package": "vsce package --baseContentUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/",
-    "publish": "vsce publish"
+    "package": "vsce package --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/",
+    "publish": "vsce publish --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/"
   },
   "devDependencies": {
     "@vscode/vsce": "^3.0.0"
