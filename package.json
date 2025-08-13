@@ -2,12 +2,26 @@
   "name": "idea-newui-dark",
   "displayName": "Intellij IDEA New UI Dark",
   "description": "A VS Code theme inspired by IntelliJ IDEA New UI Dark, mainly tuned for Java.",
-  "repository": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark",
+  "keywords": [
+		"java",
+		"intellij",
+		"darcula",
+		"semantic-highlighting"
+	],
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark.git"
+  },
+  "bugs": {
+		"url": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark/issues"
+	},
+  "homepage": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark",
   "version": "0.8.0",
+  "author": "tzraeq <tzraeq@gmail.com>",
   "publisher": "tzraeq",
   "license": "MIT",
   "engines": {
-    "vscode": "^1.84.0"
+    "vscode": "^1.75.0"
   },
   "categories": [
     "Themes"
@@ -31,7 +45,7 @@
     ]
   },
   "scripts": {
-    "package": "vsce package",
+    "package": "vsce package --baseContentUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/",
     "publish": "vsce publish"
   },
   "devDependencies": {
