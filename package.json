@@ -14,13 +14,13 @@
 	],
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark.git"
+    "url": "https://github.com/tzraeq/vscode-theme-idea-newui-dark.git"
   },
   "bugs": {
-		"url": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark/issues"
+		"url": "https://github.com/tzraeq/vscode-theme-idea-newui-dark/issues"
 	},
-  "homepage": "https://gitee.com/baOZe/vscode-theme-idea-newui-dark",
-  "version": "0.8.0",
+  "homepage": "https://github.com/tzraeq/vscode-theme-idea-newui-dark",
+  "version": "0.8.1",
   "author": "tzraeq <tzraeq@gmail.com>",
   "publisher": "tzraeq",
   "license": "MIT",
@@ -49,8 +49,8 @@
     ]
   },
   "scripts": {
-    "package": "vsce package --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/",
-    "publish": "vsce publish --baseImagesUrl https://gitee.com/baOZe/vscode-theme-idea-newui-dark/blob/main/"
+    "package": "vsce package",
+    "publish": "vsce publish"
   },
   "devDependencies": {
     "@vscode/vsce": "^3.0.0"
