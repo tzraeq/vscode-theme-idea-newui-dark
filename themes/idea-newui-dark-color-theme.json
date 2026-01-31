@@ -1,4 +1,8 @@
 {
+	"$schema": "vscode://schemas/color-theme",
+	"name": "IDEA New UI Dark",
+	"type": "dark",
+	"include": "./dark_vs.json",
   "colors": {
     "titleBar.activeBackground": "#2b2d30",
     "titleBar.inactiveBackground": "#2b2d30",
